@@ -1,0 +1,12 @@
+streamlit
+pandas
+scikit-learn
+matplotlib
+seaborn
+nltk
+pypdf
+python-docx
+plotly
+numpy
+joblib
+PyPDF2

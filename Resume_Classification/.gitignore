@@ -1,0 +1,25 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
+
+# Dataset files - do not upload personal resumes
+data/raw/*
+data/processed/*
+
+# Temporary files
+*.log
+.DS_Store
